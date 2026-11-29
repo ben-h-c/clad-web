@@ -1,0 +1,76 @@
+---
+type: "broadcast"
+headline: "Schmitt calls USAID 'biggest fraud' after release of Biden-era files on disinformation work"
+summary: "The Fox News segment features Sen. Eric Schmitt reacting to the Trump administration's November 2026 release of 248 internal USAID documents on the agency's Biden-era work countering disinformation, including contacts with social media platforms and partnerships with groups like the Global Disinformation Index. Schmitt describes USAID as the 'biggest fraud,' alleges it funded mass migration, global censorship, DEI programs, and 'Guatemalan sex change operations,' and links it to his prior Missouri v. Biden lawsuit on government-Big Tech collusion. The pair discuss Marco Rubio's 2025 cuts (described as 94% of staff and programs), dismiss Democratic warnings of humanitarian harm as overblown, and call for DOJ investigation and permanent defunding."
+publishedAt: 2026-11-29T07:30:34.000Z
+sourceUrl: "https://www.youtube.com/watch?v=wAYmfHNH7pY"
+sourceTitle: "Fox News"
+section: "Politics"
+letterGrade: "C-"
+factualityScore: 55
+politicalLean: "right"
+leanScore: 72
+leanRationale: "The segment relies exclusively on Sen. Schmitt and host Kellyanne Conway, frames all USAID work as 'corruption,' 'radical racial agenda,' and 'censorship enterprise' using loaded terms, celebrates cuts without noting documented humanitarian disruptions, and omits Samantha Power's defense or independent analyses showing the files are cherry-picked proposals rather than proven illegal acts."
+gradeRationale: "Graded C-: most core claims (release of files showing disinformation partnerships, prior Schmitt censorship case, Rubio-led cuts of ~83% of programs) are verified by primary documents and official announcements, but hyperbolic assertions of 'hundreds of billions' in fraud, direct domestic censorship by USAID, and 'starving children' predictions proven false are presented without counter-evidence or scale."
+topics:
+  - "USAID files"
+  - "Government censorship"
+  - "Foreign aid cuts"
+  - "US Politics"
+assessment: "The broadcast accurately reports the existence and content focus of the newly released 'USAID Files,' which document agency efforts to combat foreign disinformation through tech partnerships, flagging, and proposals to downrank or defund outlets. However, viewers miss critical context: the documents are a selective release chosen by the Trump administration and DOGE, many items are proposals whose implementation is unclear, and USAID's core work involved humanitarian aid, health programs, and disaster relief that accounted for the bulk of its ~$40-50B annual spending (under 1% of the federal budget). Claims of widespread domestic censorship by USAID overstate the record; the Missouri v. Biden case focused on other agencies and yielded a limited settlement. Omitted are reports of increased deaths from infectious diseases and disrupted aid after the 2025 cuts, as well as Samantha Power's rebuttal that the files ignore the agency's disease-prevention and poverty-alleviation successes. The framing presents one side of a partisan transparency effort as unassailable proof of systemic depravity."
+notableConcerns:
+  - "Hyperbolic and unsupported claims of 'hundreds of billions' wasted on fraud and direct domestic censorship by USAID"
+  - "Failure to provide scale or counter-evidence on humanitarian impacts of 2025 cuts despite documented reports of excess mortality"
+  - "Exclusive reliance on Republican sources with no opposing expert or former USAID official"
+keyMoments:
+  - claim: "USAID is the biggest fraud ever perpetrated on the American people, with hundreds of billions of dollars funding mass migration and censorship at home and abroad"
+    verdict: "disputed"
+    note: "USAID disbursed ~$40-50B annually (total foreign aid ~1% of federal budget); files show disinformation work but no evidence of 'hundreds of billions' in fraud or direct domestic censorship. Humanitarian programs dominated spending."
+  - claim: "Newly released files show USAID funded anti-disinformation efforts that were actually used to silence dissent and control information"
+    verdict: "missing context"
+    note: "Files document contacts with Meta/Google on content removal (often foreign threats) and GDI proposals to defund/downrank/deplatform; many were proposals, focused abroad, and do not prove illegal domestic censorship per Supreme Court ruling in Murthy v. Missouri."
+  - claim: "Missouri v. Biden uncovered a vast censorship enterprise among government agencies and Big Tech"
+    verdict: "verified"
+    note: "Schmitt filed the case as AG; it led to discovery and a 2026 settlement restricting certain agencies from pressuring platforms on protected speech, though Supreme Court limited standing on broader claims."
+  - claim: "After Rubio cut 94% of USAID staff and programs, predictions of starving children and malaria deaths did not materialize"
+    verdict: "disputed"
+    note: "Rubio terminated ~83% of programs in 2025; multiple reports (ProPublica, WaPo, CGD) document disrupted health services, cholera outbreaks, and hundreds of thousands of excess deaths from HIV/malaria/TB, contradicting the claim."
+  - claim: "USAID paid for DEI programming and Guatemalan sex change operations"
+    verdict: "missing context"
+    note: "A $2M grant to a Guatemalan LGBTQ+ group supported gender-affirming care (primarily hormones, counseling, not surgeries) plus economic empowerment; only ~$350K disbursed. 'DEI' references appear in broader programming but are exaggerated here."
+videoId: "wAYmfHNH7pY"
+videoTitle: "'A lot of corruption’: Sen Eric Schmitt on released USAID documents"
+politicians:
+  - name: "Eric Schmitt"
+    slug: "eric-schmitt"
+  - name: "Marco Rubio"
+    slug: "marco-rubio"
+thumbnail: "https://img.youtube.com/vi/wAYmfHNH7pY/maxresdefault.jpg"
+mediaStyle: "overlay"
+thumbFocusX: 50
+thumbFocusY: 40
+mediaNote: "default 16:9 framing (no vision)"
+citations:
+  - title: "Trump administration reboots USAID website with unredacted memos, emails"
+    url: "https://washingtonpost.com/national-security/2026/11/27/trump-administration-reboots-usaid-website-with-unredacted-memos-emails/"
+  - title: "USAID posts 248 internal files on its past disinformation work with Meta and YouTube"
+    url: "https://www.trendcanopy.com/news/usaid-files-disinformation-meta-youtube"
+  - title: "Exclusive: Ex-Administrator Samantha Power responds to USAID file release"
+    url: "https://www.devex.com/news/exclusive-ex-administrator-samantha-power-responds-to-usaid-file-release-113982"
+  - title: "Marco Rubio says purge of USAID programs complete, with 83% gone"
+    url: "https://www.bostonglobe.com/2025/03/10/nation/rubio-usaid-foreign-aid-doge/"
+  - title: "What the data says about US foreign aid"
+    url: "https://www.pewresearch.org/short-reads/2025/02/06/what-the-data-says-about-us-foreign-aid/"
+  - title: "USAID: From $15B to $50B in 6 Years"
+    url: "https://www.openspending.us/usaid"
+  - title: "Marco Rubio’s claim that it’s ‘a lie’ that people have died from foreign-aid cuts"
+    url: "https://washingtonpost.com/politics/2025/05/28/rubio-aid-cuts-deaths-fact-checker"
+  - title: "U.S. Spends $2 Million to Provide Gender Transition Surgeries in Guatemala"
+    url: "https://snopes.com/fact-check/usaid-guatemala-gender-affirming-care"
+  - title: "Schmitt Celebrates Historic First Amendment Victory in Landmark Missouri V. Biden Case"
+    url: "https://www.schmitt.senate.gov/media/press-releases/schmitt-celebrates-historic-first-amendment-victory-in-landmark-missouri-v-biden-case/"
+  - title: "Murthy v. Missouri"
+    url: "https://en.wikipedia.org/wiki/Murthy_v._Missouri"
+---
+
+
